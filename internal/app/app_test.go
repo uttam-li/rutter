@@ -66,6 +66,7 @@ func TestInstallSyncStatusUninstall(t *testing.T) {
 
 	assertGeneratedConfig(t, filepath.Join(configDir, "opencode.jsonc"), "me/model", 2)
 	assertFile(t, filepath.Join(configDir, "AGENTS.md"), "# rules")
+	assertFile(t, filepath.Join(configDir, "pstack-models.md"), "models")
 	assertFile(t, filepath.Join(configDir, "agents", "design.md"), "design")
 	assertFile(t, filepath.Join(configDir, "skills", "foo", "SKILL.md"), "skill")
 
@@ -215,6 +216,7 @@ func writeRepo(t *testing.T, repoDir string) {
 			"permissions": [{"action": "shell", "resource": "*git push*", "effect": "ask"}]
 		}`,
 		"config/AGENTS.md":           "# rules",
+		"config/pstack-models.md":    "models",
 		"config/agents/design.md":    "design",
 		"config/commands/test.md":    "command",
 		"config/skills/foo/SKILL.md": "skill",

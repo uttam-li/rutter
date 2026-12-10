@@ -18,7 +18,7 @@ import (
 
 // ConfigItems are the entries linked from the config repository into the
 // OpenCode config directory.
-var ConfigItems = []string{"AGENTS.md", "agents", "commands", "skills"}
+var ConfigItems = []string{"AGENTS.md", "pstack-models.md", "agents", "commands", "skills"}
 
 // Source keeps the config repository checkout current.
 type Source interface {

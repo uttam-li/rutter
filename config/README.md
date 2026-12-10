@@ -5,6 +5,7 @@
 ```text
 config/
 ├── AGENTS.md                    # global instructions
+├── pstack-models.md             # pstack model routing, linked as an instruction file
 ├── agents/                      # subagents
 ├── commands/                    # slash commands
 ├── skills/                      # skills
@@ -16,6 +17,7 @@ config/
 ## What gets linked
 
 - `AGENTS.md`
+- `pstack-models.md`
 - `agents/`
 - `commands/`
 - `skills/`

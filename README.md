@@ -16,7 +16,7 @@ It keeps the CLI and the config in one repository:
 - Clones the config repository into a local data directory.
 - Merges `config/opencode.base.json` with a machine-local `opencode.personal.json`.
 - Writes the generated config to OpenCode's config directory.
-- Links `AGENTS.md`, `agents/`, `commands/`, and `skills/` into place.
+- Links `AGENTS.md`, `pstack-models.md`, `agents/`, `commands/`, and `skills/` into place.
 - Backs up existing files instead of deleting them.
 - Records a manifest so `rutter uninstall` can restore the machine.
 - Asks OpenCode to reload after install and sync.
