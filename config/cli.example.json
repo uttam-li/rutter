@@ -12,7 +12,7 @@
   "session": {
     "sidebar": "auto",
     "scrollbar": false,
-    "thinking": "hide",
+    "thinking": "show",
     "markdown": "rendered"
   },
   "animations": true

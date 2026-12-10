@@ -1,23 +1,45 @@
-# Global agent rules
+# Global Agent Instructions
 
-## Step 0
+## Skills
 
-Before any other tool, unless it is already loaded, call `skill({ name: "unslop" })`.
+Before using any other tool, load the `unslop` skill unless it is already loaded.
 
-When the task matches, load the related skill:
+`skill({ name: "unslop" })`
 
-- UI/UX: call `skill({ name: "modern-web-guidance" })` and `skill({ name: "ui-unslop" })`.
-- TypeScript: call `skill({ name: "typescript-best-practices" })`.
-- Browser: call `skill({ name: "browser" })`; use `playwright-cli` only as a last resort.
+Read: `~/.agents/skills/unslop/SKILL.md`
 
-## Version control
+Load additional skills when relevant:
 
-Do not push to origin without approval. Create branches and commits locally only.
+- **UI/UX:** `ui-slop`
+- **TypeScript:** `typescript-best-practices`
+- **Browser:** always `browser`, use `playwright-cli` only as a last resort.
+
+## Version Control
+
+- Never push to `origin` without my explicit permission.
+- Local branches and commits are allowed.
+- Always get approval before pushing changes.
 
 ## Wayfinder
 
-Put wayfinder maps and tickets in `.wayfinder/` at the project root unless told otherwise. If a map already exists, create a new one alongside it instead of extending it.
+- Store all Wayfinder maps and tickets in `.wayfinder/` at the project root.
+- If a map already exists, create a new one alongside it. Do not modify or extend existing maps unless explicitly instructed.
+- Don't commits Wayfinder (dirs) maps and tickets. Keep them for local tracking only.
 
-## Package managers
+## Package Managers
 
-Use Bun by default. If Bun does not work, use pnpm; consider npm only if neither works.
+Use the following priority:
+
+- **Bun:** Default.
+- **pnpm:** Fallback if Bun fails.
+- **npm:** Use only if neither Bun nor pnpm works.
+
+## Sub-agents
+
+Always use `deepseek-v4.1-flash#max` when launching sub-agents or delegates.
+
+## Application Servers
+
+- While woking on any project, start necessary server in background. Restart when necessary.
+- Use `pm2` to start application servers.
+- Redirect server output to log files under `/tmp` for monitoring.

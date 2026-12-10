@@ -1,50 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "model": "opencode-go/deepseek-v4.1-flash",
-  "agents": {
-    "build": {
-      "request": {
-        "body": {
-          "reasoningEffort": "max"
-        }
-      }
-    },
-    "plan": {
-      "request": {
-        "body": {
-          "reasoningEffort": "max"
-        }
-      }
-    },
-    "general": {
-      "request": {
-        "body": {
-          "reasoningEffort": "max"
-        }
-      }
-    },
-    "explore": {
-      "request": {
-        "body": {
-          "reasoningEffort": "max"
-        }
-      }
-    },
-    "debug": {
-      "request": {
-        "body": {
-          "reasoningEffort": "max"
-        }
-      }
-    },
-    "review": {
-      "request": {
-        "body": {
-          "reasoningEffort": "max"
-        }
-      }
-    }
-  },
   "mcp": {
     "servers": {
       "browse": {
@@ -54,9 +10,9 @@
           "OPENCODE_BROWSER_RUNTIME": "auto-update"
         }
       },
-      "open-pencil": {
-        "type": "local",
-        "command": ["openpencil-mcp"]
+      "storybook": {
+        "type": "remote",
+        "url": "http://localhost:6006/mcp"
       }
     }
   }
